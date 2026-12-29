@@ -1,0 +1,10 @@
+{
+  "name": "herencia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Un juego de estrategia para dos en el que cada movimiento le da una piedra al rival.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs --check && node tests/engine.cjs && node tests/ui.cjs"
+  }
+}
